@@ -19,6 +19,16 @@
 
 </div>
 
+> ### ⚠️ 这是个人改动版，非官方
+>
+> 本仓库是 [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) 的**个人改动版（fork）**，
+> 由 KanzakiD 维护，**与原作者无关，不代表上游立场**。
+>
+> - **问题请提到本仓库**，不要提交到上游仓库的 issue / discussion 区。
+> - 基线版本：上游 `v1.0.1`（commit `7c3c0bf`），LICENSE 沿用上游 **AGPL-3.0**。
+> - 仅用于个人学习与自用，保留上游全部版权声明与许可证。
+> - 上游文档站点：<https://musicfree.catcat.work>
+
 ## 简介
 
 一个插件化、定制化、无广告的免费音乐播放器，目前支持 Android 与 HarmonyOS，适配手机、平板、折叠屏与车机横屏。
